@@ -1,0 +1,12 @@
+requests==2.31.0
+pandas==2.2.0
+streamlit==1.29.0
+plotly==5.17.0
+python-dotenv==1.0.0
+gspread==5.12.4
+oauth2client==4.1.3
+mcp==1.12.3
+ollama==0.2.1
+asyncio==3.4.3
+pydantic==2.8.0
+websockets==12.0
